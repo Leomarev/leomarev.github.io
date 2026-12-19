@@ -1,0 +1,15 @@
+---
+layout: default
+---
+
+<link rel="stylesheet" href="{{ '/assets/css/gallery.css' | relative_url }}" />
+<div class="gallery">
+	{% for p in site.data.projects %}
+	<a class="card" href="{{ p.link }}">
+		<img src="{{ p.image | relative_url }}" alt="{{ p.title }}" />
+		<span class="tag">{{ p.tag }}</span>
+		<h3>{{ p.title }}</h3>
+		<p>{{ p.text }}</p>
+	</a>
+	{% endfor %}
+</div>

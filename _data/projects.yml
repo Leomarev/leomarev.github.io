@@ -1,0 +1,5 @@
+- title: Pulsmesser
+  text: Herzfrequenz per Fingerclip und Arduino.
+  image: /assets/img/pulsmesser.jpg
+  link: https://github.com/leomarev/pulsmesser
+  tag: Hardware

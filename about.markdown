@@ -4,15 +4,22 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+Welcome!
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+On this site, I will post my personal projects, that I made in my free time.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+My goal here is to learn. For this I will follow some baseline rules:
 
+- Completely no AI: Not using AI for anything will be difficult and I will come across a few problems,
+  where I will struggle for some time, without making any progress.
+  But in my opinion, this struggling is where we learn the most. And like I said, learning is my main goal here.
+- All external sources must be named.
+- Everyting that I do should be documented with text and images. Even thoughts and ideas. But only as long, as
+  it doesn't clutter up the rest.
 
-[jekyll-organization]: https://github.com/jekyll
+All my Projects will be documented the same way:
+
+- First a description and the goal that I set in mind with that project.
+- Then comes the main part, where I write about everything from start to finish, also including struggles and mistakes.
+- The final Result.
+- A quick recap on what I would change If I start anew and what I should remember for future projects.
